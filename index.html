@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Babyyy ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffe0e9, #fff0f3, #ffd6e0);
+  font-family: 'Trebuchet MS', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  color: #8d294b;
+  padding: 20px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: floatUp 7s linear infinite;
+  opacity: .6;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(255,255,255,.85);
+  border-radius: 28px;
+  padding: 30px 22px;
+  text-align: center;
+  box-shadow: 0 12px 40px #c45b7a35;
+  border: 2px solid white;
+  position: relative;
+  z-index: 2;
+}
+
+.slide {
+  display: none;
+  animation: appear .6s ease;
+}
+
+.slide.active {
+  display: block;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px) scale(.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+h1 {
+  font-size: 30px;
+  margin: 15px 0;
+  color: #c23d68;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 14px 0;
+}
+
+.teddy {
+  font-size: 100px;
+  margin: 15px 0;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-9px) rotate(3deg); }
+}
+
+.rose {
+  font-size: 75px;
+  margin: 15px;
+  animation: sway 2s infinite ease-in-out;
+}
+
+@keyframes sway {
+  50% { transform: rotate(10deg) scale(1.08); }
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 23px;
+  margin: 9px 5px;
+  background: #e75b83;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 12px #e75b8340;
+  transition: .2s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  background: #cc3f6b;
+}
+
+.secondary {
+  background: #f5a2b9;
+}
+
+.note {
+  background: #fff1f5;
+  border: 1px dashed #e98ba7;
+  border-radius: 20px;
+  padding: 20px 16px;
+  text-align: left;
+  margin: 18px 0;
+}
+
+.note p {
+  font-size: 16px;
+}
+
+.small {
+  font-size: 13px;
+  color: #b45b78;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- SLIDE 1 -->
+  <div class="slide active">
+    <div class="teddy">🧸🌹</div>
+    <h1>Sorryy Babyyy ❤️</h1>
+    <p>
+      Aapke liye ek chhotu sa teddy rose lekar aaya hai...
+      <br>
+      Aur woh dil se sorry bol raha hai 🥺
+    </p>
+    <p>Ab please gussa chhod do na meri jaan ❤️</p>
+    <button onclick="nextSlide()">Idhar aao babyyy 💗</button>
+  </div>
+
+  <!-- SLIDE 2 -->
+  <div class="slide">
+    <div class="teddy">🧸</div>
+    <h1>Ek tight hug? 🥺</h1>
+    <p>
+      Aao babyyy, mere paas aao...
+      <br>
+      Aapko ek bohot pyaara sa hug dena hai 🤗
+    </p>
+    <p>Thoda sa pyaar aur dher saara sorry ❤️</p>
+    <button onclick="nextSlide()">Hug lelo 🤗</button>
+  </div>
+
+  <!-- SLIDE 3 -->
+  <div class="slide">
+    <div class="rose">🌹💐🌹</div>
+    <h1>Aapke liye flowers ❤️</h1>
+    <p>
+      Ye saare roses sirf meri pyaari si jaan ke liye.
+      <br>
+      Ab please ek baar muskura do na babyyy 🥹
+    </p>
+    <button onclick="nextSlide()">Aage dekho jaanuu 💕</button>
+  </div>
+
+  <!-- SLIDE 4 -->
+  <div class="slide">
+    <div class="teddy">🧸💌</div>
+    <h1>Meri baat suno na babyyy</h1>
+
+    <div class="note">
+      <p>
+        Sorryy babyyy, batameezi se baat krii.
+        Sorryy babbyy, kabhii nhi krungaa meri jaan.
+        Pls maaf krdoo.
+        <br><br>
+        Aapko chhodke nhi jaana chahta.
+        Pls ek last chance dedo.
+        Is baar pakka disappoint nhi rkungaa.
+        <br><br>
+        Sorryy babyyyy, so soo sooryyyy.
+        I loveee youuuu mere beteee bohot jyadaaa ❤️🥺
+      </p>
+    </div>
+
+    <button onclick="nextSlide()">Maaf kar do na? 🥺</button>
+  </div>
+
+  <!-- SLIDE 5 -->
+  <div class="slide">
+    <div class="teddy">🥺🧸❤️</div>
+    <h1>Please meri jaan...</h1>
+    <p>
+      Aao na babyyy, ab gussa chhod do.
+      <br>
+      Aapko bohot saara pyaar aur kisses dene hain 😘
+    </p>
+    <button onclick="nextSlide()">Ek kiss do 😚</button>
+  </div>
+
+  <!-- SLIDE 6 -->
+  <div class="slide">
+    <div class="teddy">🧸💕🧸</div>
+    <h1>I Love Youuuu Babyyy! ❤️</h1>
+    <p>
+      Aap meri bohot pyaari si jaan ho.
+      <br>
+      Aapko hamesha khush rakhna chahta hun.
+      <br>
+      No more batameezi, pakka promise! 🥺
+    </p>
+    <h1>Muahhhhh 😘😘</h1>
+    <button onclick="celebrate()">Ek baar smile kar do ❤️</button>
+    <p id="final" style="display:none;">
+      YAYYYYY! Meri babyyy ki smile sabse pyaari hai! 🥹💗
+      <br>So so so sorryyy! ❤️
+    </p>
+  </div>
+
+</div>
+
+<script>
+let current = 0;
+const slides = document.querySelectorAll('.slide');
+
+function nextSlide() {
+  slides[current].classList.remove('active');
+  current++;
+  if (current >= slides.length) current = slides.length - 1;
+  slides[current].classList.add('active');
+}
+
+function celebrate() {
+  document.getElementById('final').style.display = 'block';
+  for (let i = 0; i < 25; i++) {
+    let heart = document.createElement('div');
+    heart.innerHTML = ['❤️','💗','💕','🌹','😘'][Math.floor(Math.random()*5)];
+    heart.className = 'heart';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (3 + Math.random()*4) + 's';
+    heart.style.fontSize = (18 + Math.random()*20) + 'px';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 7000);
+  }
+}
+
+// Floating hearts
+setInterval(() => {
+  let heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerHTML = ['❤️','💕','🌸','💗'][Math.floor(Math.random()*4)];
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.fontSize = '20px';
+  heart.style.animationDuration = (5 + Math.random()*4) + 's';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 9000);
+}, 700);
+</script>
+
+</body>
+</html>
